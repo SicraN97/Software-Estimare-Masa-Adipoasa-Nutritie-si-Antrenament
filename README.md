@@ -1,6 +1,6 @@
 # Arhitectură software pentru estimarea maselor adipoase prin tehnici de Pose Estimation și personalizarea regimului alimentar și de antrenament
 
-Proiect de licență — **Universitatea Internațională Danubius**, Facultatea de Media, Design și Tehnologie, Programul de studii: Informatică.
+Proiect — **Universitatea Internațională Danubius**, Facultatea de Media, Design și Tehnologie, Programul de studii: Informatică.
 
 * **Student:** Andrei-Narcis Slate
 * **Coordonator științific:** Conf. dr. Florin Postolache
